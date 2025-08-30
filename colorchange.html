@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Background Color Changer</title>
+</head>
+
+<body>
+
+    <h2>Enter a color to change the background</h2>
+
+    <input type="text" id="colorInput" placeholder="Enter color (e.g., red, blue, #f0f0f0)">
+    <button onclick="changeBackgroundColor()">Submit</button>
+
+    <script>
+        function changeBackgroundColor() {
+            // Get the input value
+            let color = document.getElementById("colorInput").value;
+
+            // Change the background color of the page
+            document.body.style.backgroundColor = color;
+        }
+    </script>
+
+</body>
+
+</html>
